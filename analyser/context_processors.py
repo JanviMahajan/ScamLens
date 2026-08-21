@@ -1,0 +1,4 @@
+from django.conf import settings
+
+def app_mode(request):
+    return {"demo_mode": not bool(settings.GEMINI_API_KEY)}

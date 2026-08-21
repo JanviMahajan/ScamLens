@@ -1,0 +1,24 @@
+{% extends 'base.html' %}{% block title %}ScamLens — Pause. Scan. Know.{% endblock %}{% block content %}
+<section class="hero"><div class="container"><div class="row align-items-center g-5">
+  <div class="col-lg-7"><div class="eyebrow">Explainable scam-risk guidance</div><h1>Pause. Scan. Know<br><span>before you trust.</span></h1>
+    <p class="lead">Turn a suspicious message, screenshot or link into a clear risk report—so you can slow down, spot warning signs and decide what to verify next.</p>
+    <div class="d-flex flex-wrap gap-3"><a class="btn btn-primary btn-lg" href="{% url 'analyse' %}">Analyse Something <span>→</span></a><a class="btn btn-soft btn-lg" href="#how">See how it works</a></div>
+    <div class="trust-row"><span>✓ No account required</span><span>✓ Screenshots aren’t stored</span><span>✓ Evidence-based explanations</span></div>
+  </div>
+  <div class="col-lg-5"><div class="hero-visual"><div class="orb"></div><div class="shield">⌕<span></span></div>
+    <div class="float-card card-a"><span class="signal high">!</span><div><b>Pressure detected</b><small>“Pay today to confirm…”</small></div></div>
+    <div class="float-card card-b"><span class="signal safe">✓</span><div><b>Know what to ask</b><small>3 verification steps</small></div></div>
+  </div></div>
+</div></div></section>
+<section class="section"><div class="container"><div class="section-head"><span>Built for the messages we all receive</span><h2>One calm second opinion.</h2></div>
+<div class="scam-grid">
+  <div class="mini-card">💼<b>Jobs & internships</b></div><div class="mini-card">🛍<b>Shopping offers</b></div><div class="mini-card">💳<b>Payment requests</b></div><div class="mini-card">↗<b>Investments & crypto</b></div><div class="mini-card">⌂<b>Rental listings</b></div><div class="mini-card">◎<b>Social messages</b></div><div class="mini-card">↻<b>Subscription trials</b></div><div class="mini-card">✉<b>Email & WhatsApp</b></div>
+</div></div></section>
+<section class="section section-dark" id="how"><div class="container"><div class="section-head light"><span>A simple, private workflow</span><h2>Clarity in three steps.</h2></div><div class="row g-4">
+  <div class="col-md-4"><div class="step"><em>01</em><div class="step-icon">⌁</div><h3>Share the signal</h3><p>Paste a message, upload a screenshot, or provide a URL. You choose how much context to share.</p></div></div>
+  <div class="col-md-4"><div class="step"><em>02</em><div class="step-icon">⌕</div><h3>Scan the context</h3><p>ScamLens examines patterns, claims, pressure tactics and link characteristics without visiting the URL.</p></div></div>
+  <div class="col-md-4"><div class="step"><em>03</em><div class="step-icon">✓</div><h3>Act with confidence</h3><p>Get exact evidence, cautious guidance, questions to ask and practical next steps.</p></div></div>
+</div></div></section>
+<section class="section"><div class="container"><div class="disclaimer-card"><div class="privacy-icon">♢</div><div><span class="eyebrow">Privacy by design</span><h2>Your caution should not cost your privacy.</h2><p>Uploaded screenshots are processed temporarily and never permanently stored. Reports are private to your anonymous browser session. Avoid sharing passwords, OTPs, card numbers, bank details or sensitive identity documents.</p></div></div>
+<div class="ai-note"><b>About AI limitations</b><p>ScamLens provides risk guidance, not a verdict. AI and automated rules can miss context or make mistakes and cannot guarantee whether something is legitimate. Independently verify important claims.</p></div></div></section>
+{% endblock %}
