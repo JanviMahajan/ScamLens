@@ -2,6 +2,10 @@
 
 ScamLens is a beginner-friendly Django MVP that turns suspicious messages, screenshots and URLs into cautious, explainable risk guidance. It runs immediately in deterministic Demo Analysis Mode, and optionally uses Gemini for multimodal analysis.
 
+## Live Demo
+
+[Open ScamLens on Render](https://scamlens-28ap.onrender.com/)
+
 ## Run on a Mac
 
 From this folder:
@@ -19,7 +23,7 @@ The app works without an API key. To enable Gemini, edit .env, add GEMINI_API_KE
 
 ## Deploy on Render
 
-The included Render Blueprint creates the web service and PostgreSQL database. Connect the repository in Render and choose Blueprint deployment, then provide GEMINI_API_KEY when prompted.
+The included Render Blueprint creates the web service with SQLite for a zero-cost demo deployment. Connect the repository in Render and choose Blueprint deployment, then provide GEMINI_API_KEY when prompted.
 
 Manual Render commands:
 
