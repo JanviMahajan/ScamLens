@@ -1,0 +1,16 @@
+services:
+  - type: web
+    name: scamlens
+    runtime: python
+    buildCommand: ./build.sh
+    startCommand: gunicorn scamlens.wsgi:application --bind 0.0.0.0:$PORT --workers 1 --timeout 120
+    healthCheckPath: /
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.13.5
+      - key: DEBUG
+        value: "False"
+      - key: SECRET_KEY
+        generateValue: true
+      - key: GEMINI_API_KEY
+        sync: false

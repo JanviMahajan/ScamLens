@@ -7,4 +7,5 @@ media/
 .DS_Store
 .coverage
 htmlcov/
+staticfiles/
 

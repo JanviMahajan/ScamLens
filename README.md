@@ -17,6 +17,17 @@ Open http://127.0.0.1:8000/. Stop the server with Control-C.
 
 The app works without an API key. To enable Gemini, edit .env, add GEMINI_API_KEY=your_real_key_here, and restart the server. Never commit .env; it is ignored by Git.
 
+## Deploy on Render
+
+The included Render Blueprint creates the web service and PostgreSQL database. Connect the repository in Render and choose Blueprint deployment, then provide GEMINI_API_KEY when prompted.
+
+Manual Render commands:
+
+    Build command: ./build.sh
+    Start command: gunicorn scamlens.wsgi:application --bind 0.0.0.0:$PORT --workers 1 --timeout 120
+
+Set DEBUG=False, generate a strong SECRET_KEY, and optionally set GEMINI_API_KEY. Render automatically supplies RENDER_EXTERNAL_HOSTNAME. If DATABASE_URL is omitted, ScamLens uses SQLite. Render's free filesystem is ephemeral, so SQLite reports and sessions can be reset after restarts or redeployments. The Django project module is scamlens and its WSGI application is scamlens.wsgi:application.
+
 ## Features
 
 - Responsive Bootstrap 5 landing, analysis, report and private history pages
